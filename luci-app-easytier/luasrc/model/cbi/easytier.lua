@@ -14,9 +14,7 @@ switch = s:taboption("general",Flag, "enabled", translate("Enable"))
 switch.rmempty = false
 
 etcmd = s:taboption("general", ListValue, "etcmd", translate("Startup Method"),
-        translate("Official Web Console: <a href=\"https://easytier.cn/web\" target=\"_blank\">https://easytier.cn/web</a><br>"
-                .. "Official Configuration File Generator: <a href=\"https://easytier.cn/web/index.html#/config_generator\" target=\"_blank\">"
-                .. "https://easytier.cn/web/index.html#/config_generator</a><br>Please note to set the RPC port to 15888"))
+        translate("Please note to set the RPC port to 15888"))
 etcmd.default = "etcmd"
 etcmd:value("etcmd", translate("Default"))
 etcmd:value("config", translate("Configuration File"))
@@ -45,9 +43,7 @@ end
 
 web_config = s:taboption("general", Value, "web_config", translate("Web Server Address"),
         translate("Web configuration server address. (-w parameter)<br>"
-                .. "For a self-hosted Web server, use the format: udp://server_address:22020/username<br>"
-                .. "For the official Web server, use the format: username<br>"
-                .. "Official Web Console: <a href='https://easytier.cn/web'>easytier.cn/web</a>"))
+                .. "For a self-hosted Web server, use the format: udp://server_address:22020/username"))
 web_config.placeholder = "admin"
 web_config:depends("etcmd", "web")
 
@@ -91,9 +87,7 @@ ip6addr.placeholder = "2001:db8::1"
 ip6addr:depends("etcmd", "etcmd")
 
 peeradd = s:taboption("general", DynamicList, "peeradd", translate("Peer Nodes"),
-        translate("Initial connected peer nodes (-p parameter)<br>"
-                .. "Public server status check: <a href='https://uptime.easytier.cn' target='_blank'>"
-                .. "Click here to check</a>"))
+        translate("Initial connected peer nodes (-p parameter)"))
 peeradd:depends("etcmd", "etcmd")
 
 external_node = s:taboption("general", Value, "external_node", translate("Shared Node Address"),
