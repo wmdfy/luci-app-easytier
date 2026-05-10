@@ -9,7 +9,4 @@ rpc_portal = "0.0.0.0:15888"
 network_name = "mynetwork"
 network_secret = "mysecret"
 
-[[peer]]
-uri = "tcp://public.easytier.top:11010"
-
 

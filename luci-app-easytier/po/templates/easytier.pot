@@ -604,11 +604,6 @@ msgstr ""
 msgid "Off"
 msgstr ""
 
-#: applications/luci-app-easytier/luasrc/model/cbi/easytier.lua:106
-#: applications/luci-app-easytier/luasrc/model/cbi/easytier.lua:113
-msgid "Official Server - tcp://public.easytier.top:11010"
-msgstr ""
-
 #: applications/luci-app-easytier/luasrc/model/cbi/easytier.lua:35
 msgid ""
 "Official Web Console: <a href=\"https://easytier.cn/web\" target=\"_blank"

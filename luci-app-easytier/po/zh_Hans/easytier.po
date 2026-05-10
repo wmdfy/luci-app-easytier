@@ -540,11 +540,6 @@ msgstr "关闭:不监听任何端口，只连接到对等节点 （--no-listener
 msgid "Off"
 msgstr "关闭"
 
-#: applications/luci-app-easytier/luasrc/model/cbi/easytier.lua:106
-#: applications/luci-app-easytier/luasrc/model/cbi/easytier.lua:113
-msgid "Official Server - tcp://public.easytier.top:11010"
-msgstr "官方服务器 - tcp://public.easytier.top:11010"
-
 #: applications/luci-app-easytier/luasrc/model/cbi/easytier.lua:35
 msgid ""
 "Official Web Console: <a href=\"https://easytier.cn/web\" target=\"_blank"

@@ -96,14 +96,11 @@ peeradd = s:taboption("general", DynamicList, "peeradd", translate("Peer Nodes")
                 .. "Click here to check</a>"))
 peeradd:depends("etcmd", "etcmd")
 
---[=[
 external_node = s:taboption("general", Value, "external_node", translate("Shared Node Address"),
         translate("Use a public shared node to discover peer nodes, same function as the parameter above (-e parameter)"))
 external_node.default = ""
-external_node.placeholder = "tcp://public.easytier.top:11010"
-external_node:value("tcp://public.easytier.top:11010", translate("Official Server - tcp://public.easytier.top:11010"))
+external_node.placeholder = "tcp://wmdfy.wicp.net:11010"
 external_node:depends("etcmd", "etcmd")
-]=]
 
 proxy_network = s:taboption("general", DynamicList, "proxy_network", translate("Subnet Proxy"),
         translate("Export the local network to other peers in the VPN, allowing access to other devices in the current LAN (-n parameter)"))
